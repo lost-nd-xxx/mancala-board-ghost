@@ -9,3 +9,6 @@ CLAUDE.md,nonar,noupdate
 
 .git/,nonar,noupdate
 .github/,nonar,noupdate
+developer_options.txt,nonar,noupdate
+md5buildignore.txt,nonar,noupdate
+.gitignore,nonar,noupdate
